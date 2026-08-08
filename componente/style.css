@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #555555;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero-banner {
+    width: 100%;
+    height: 260px;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-banner h1 {
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.main-content {
+    padding: 40px 0;
+}
+
+.main-content h2 {
+    color: #666666;
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.main-content .subtitle {
+    color: #777777;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.image-container {
+    width: 100%;
+    height: 320px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.paragraphs p {
+    font-size: 0.85rem;
+    color: #666666;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.cards-section {
+    background-color: #f2f2f2;
+    padding: 40px 0 50px 0;
+    border-top: 1px solid #e5e5e5;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card h3 {
+    color: #666666;
+    font-size: 1rem;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.card-img {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card p {
+    font-size: 0.75rem;
+    color: #777777;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+}
+
+.btn-orange {
+    background-color: #f05a3f;
+}
+
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
